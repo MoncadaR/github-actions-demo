@@ -1,0 +1,15 @@
+name: My First GitHub Action
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  say_hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print a message
+        run: echo "Hello! This workflow ran because of a push or pull request."
+
